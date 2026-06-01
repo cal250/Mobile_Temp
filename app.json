@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "FlowFinance",
+    "slug": "flow-finance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
